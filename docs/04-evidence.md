@@ -22,8 +22,15 @@ Each level answers a different question. Build flags such as `hardware_tested: f
 | E05 | SD bootstrap configuration and resident menu execution | Selected build identity and resident observer fields; user confirmed visible disconnected menu |
 | E06 | Original-style full page displayed/hidden during extended observation | Selected native page result fields; user visual feedback recorded in narrative |
 | E07 | Later runtime candidate failed lifecycle/navigation acceptance | Brief limitation summary and retained source-note digest |
+| E08 | Four native YC conversions completed; 158 image references released | Selected device outcome and retained readback digest; no native overlay or frame-rate acceptance |
+| E09 | Inspected Vfxmix inputs identified as OSD Rt/Be | Four cross-CPU original-instruction cases using 13 named AP setters |
+| E10 | Vfxmix coefficient fields traced through register writes | 576 original-instruction cases with simulated MMIO; no hardware pixel equation |
+| E11 | GPE mode byte does not encode the four desired operations | 3,060 original-instruction cases for the tested geometry/formats; no hardware pixel execution |
+| E12 | Driver completion differs from upper YC/OSD update events | 12 queue, 160 callback, 12 adapter comparisons and 4 bypass cases, all offline |
 
 Structured observations are in [observations.json](../evidence/observations.json). Firmware identities are in [firmware-identities.json](../evidence/firmware-identities.json).
+
+The 2026-11-29 publication includes experiments through 2026-11-23. E08 is a historical device diagnostic; E09–E12 are static/original-instruction research. Their case counts do not measure frame rate or establish successful on-camera rendering. See [the current native display boundary](06-native-display-progress.md).
 
 ## What can be reproduced from this repository
 

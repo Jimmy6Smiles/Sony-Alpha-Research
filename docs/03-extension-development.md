@@ -57,6 +57,8 @@ For each interface adapter, establish:
 
 The research demonstrated UI-thread dispatch, native graphics resources, original-style controls, live-view JPEG acquisition and onboard preview processing. These are primitives, not a universal stable API.
 
+The November continuation also completed a bounded four-frame native YC acquisition/conversion diagnostic. Native display tracing subsequently distinguished the OSD compositor from the YC display input and found that upper update notifications lose completion information. See [the display progress note](06-native-display-progress.md); none of those findings establishes a working realtime overlay or capture pause/resume implementation.
+
 One graphics experiment showed why allocation space matters: a private image retained from a screen bitmap's allocation space could prevent that bitmap's retirement during format replacement. A retained address may also refer to a newly created object of a different class. Identity and lifetime require fresh checks.
 
 ## 5. Move the payload to the card

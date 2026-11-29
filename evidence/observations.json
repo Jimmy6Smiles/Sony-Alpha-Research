@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-11-05",
+  "snapshot_date": "2026-11-23",
   "target": "Sony ILCE-1M2 firmware 4.00",
   "scope": "Curated selected fields; no raw records or self-contained hardware reproduction kit. Historical experiments do not represent current installation state.",
   "entries": [
@@ -239,6 +239,183 @@
           "raw_source_included": false
         }
       ]
+    },
+    {
+      "id": "E08",
+      "date": "2026-11-18",
+      "level": [
+        "device record",
+        "subsequent user-confirmed reset"
+      ],
+      "claim": "A bounded four-frame native YC acquisition/conversion diagnostic completed and released all received image references; no realtime overlay was displayed.",
+      "observed": {
+        "converted_frames": 4,
+        "received_references": 158,
+        "released_references": 158,
+        "private_queues_closed": true,
+        "spare_output_disconnected": true,
+        "error": 0,
+        "frame_seconds": [
+          0.6532285,
+          0.6577625,
+          0.6789725,
+          0.6041105
+        ],
+        "output_size": [
+          640,
+          480
+        ],
+        "four_masks_native_display_integrated": false,
+        "capture_suspend_device_tested": false,
+        "original_photos_modified": false,
+        "full_reset_user_confirmed": true
+      },
+      "limits": [
+        "Acquisition/conversion diagnostic intervals are not display frame times or a processor rendering limit.",
+        "This record does not establish native overlay integration, capture pause/resume or sustained frame-rate acceptance.",
+        "Reset confirmation is historical, not a statement of current camera state."
+      ],
+      "readback_sha256": "064a03f5f9672b38613fdb0e74ca4d1d7c7627fd83bc32b16b96dffdb41ddfab",
+      "provenance": [
+        {
+          "kind": "retained experiment report",
+          "retained_source_sha256": "06b893d78317cb9bc0a18eafe3aac76ec8bf2a346858a8514bc5ef571c2b0f22",
+          "raw_source_included": false
+        }
+      ]
+    },
+    {
+      "id": "E09",
+      "date": "2026-11-22",
+      "level": [
+        "offline execution of original firmware instructions"
+      ],
+      "claim": "The inspected native Vfxmix call path combines two OSD image fields, not a demonstrated live YC image and confirmed photograph.",
+      "observed": {
+        "passed": true,
+        "camera_access": false,
+        "cross_cpu_cases": 4,
+        "named_fields": 13,
+        "command_class": "VDF::DevCmdUpdateOsdPin",
+        "command": {
+          "cid": "0x2001",
+          "mid": "0x501"
+        }
+      },
+      "limits": [
+        "Synthetic fields and subsystem getters; no runtime ownership or pixel execution.",
+        "Does not prove Vfxmix hardware cannot be used differently through another entry.",
+        "Does not provide a new live-frame renderer or capture pause/resume binding."
+      ],
+      "provenance": [
+        {
+          "kind": "retained experiment report",
+          "retained_source_sha256": "b9b571e140ab97497f207f7400d3bd51d301e7f4315514633dbc53ec55698d11",
+          "raw_source_included": false
+        },
+        {
+          "kind": "retained offline verifier",
+          "retained_source_sha256": "28076ed871eab028ae86156c164743d9a3b793d5f6fef86cb1a82609bb4c5215",
+          "raw_source_included": false
+        }
+      ]
+    },
+    {
+      "id": "E10",
+      "date": "2026-11-22",
+      "level": [
+        "offline execution of original firmware instructions"
+      ],
+      "claim": "Dual-input Vfxmix configuration writes coefficient controls on the checked path; single-input configuration preserves them. Pixel equations remain unproven.",
+      "observed": {
+        "passed": true,
+        "camera_access": false,
+        "original_instruction_cases": 576,
+        "simulated_mmio": true,
+        "hardware_pixel_equation_proven": false
+      },
+      "limits": [
+        "No pixel equations, live-view ownership, AP-to-CP binding, or frame rate verified."
+      ],
+      "provenance": [
+        {
+          "kind": "retained experiment report",
+          "retained_source_sha256": "efe048a4710a6f247238ed4d51687060a23d4f00263b79962e683ddfdd941f49",
+          "raw_source_included": false
+        },
+        {
+          "kind": "retained offline verifier",
+          "retained_source_sha256": "73df8f5f479aca8c327aaa68cdeed3dfc7dce2b836437fa74e022ef1feafb28b",
+          "raw_source_included": false
+        }
+      ]
+    },
+    {
+      "id": "E11",
+      "date": "2026-11-22",
+      "level": [
+        "offline execution of original firmware instructions"
+      ],
+      "claim": "For the tested geometry, formats, two engines and opacity values, BitBlit modes 1 and 3 through 255 emit identical commands. The mode byte is not the four photo-operation selector.",
+      "observed": {
+        "passed": true,
+        "camera_access": false,
+        "original_instruction_cases": 3060,
+        "groups": 12,
+        "hardware_pixel_execution": false
+      },
+      "limits": [
+        "Command/sprite builders, FIFO submission, waits and callbacks are intercepted.",
+        "No hardware pixels, native live-frame integration, or frame rate tested.",
+        "No claim about arbitrary untested parameter combinations or undocumented hardware capabilities."
+      ],
+      "provenance": [
+        {
+          "kind": "retained experiment report",
+          "retained_source_sha256": "2f43c852dce2900816ffe15894922305a7738e7935644e3e4929c4cac35a1034",
+          "raw_source_included": false
+        },
+        {
+          "kind": "retained offline verifier",
+          "retained_source_sha256": "fce7c12e1b8f365780a469ad8078a90f7d306475096315d44debb80de9bca294",
+          "raw_source_included": false
+        }
+      ]
+    },
+    {
+      "id": "E12",
+      "date": "2026-11-23",
+      "level": [
+        "offline execution of original firmware instructions"
+      ],
+      "claim": "Driver callbacks carry status, identity and target. Upper YC event 7 drops status and identity and can precede hardware submission; it does not independently prove fresh successful live-view restoration.",
+      "observed": {
+        "passed": true,
+        "camera_access": false,
+        "queue_cases": 12,
+        "completion_cases": 160,
+        "adapter_status_comparisons": 12,
+        "bypass_cases": 4,
+        "hardware_pixel_execution": false
+      },
+      "limits": [
+        "Synthetic memory-window table and queue packet.",
+        "Hardware state predicates are supplied by the verifier.",
+        "No hardware pixels, timing, IRQ timing, ownership transfer or camera performance tested."
+      ],
+      "provenance": [
+        {
+          "kind": "retained experiment report",
+          "retained_source_sha256": "1640ceab2441aab2519773361c69fa8ee08c4bbf683e4fdbd7e1fd841318acec",
+          "raw_source_included": false
+        },
+        {
+          "kind": "retained offline verifier",
+          "retained_source_sha256": "e230aeb6f0b08202fc2d281a733c5fa5548154a288898978fcfc053dc3c3bac2",
+          "raw_source_included": false
+        }
+      ]
     }
-  ]
+  ],
+  "publication_date": "2026-11-29"
 }

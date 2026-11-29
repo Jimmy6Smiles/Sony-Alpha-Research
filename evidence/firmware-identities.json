@@ -2,7 +2,8 @@
   "target": {
     "model": "ILCE-1M2",
     "firmware": "4.00",
-    "architecture": "AArch64"
+    "architecture": "AArch64",
+    "architecture_scope": "AArch64 describes the AP Linux environment; CP code is identified separately per file."
   },
   "identity_origin": "Locally recorded original-firmware extraction manifest; not a vendor-published digest. Firmware files are not included.",
   "update_package": {
@@ -29,6 +30,24 @@
     "appFw.so": {
       "size": 94665016,
       "sha256": "d04cc70b41382a147ef5c67d7e86ba706d66526aee17619767b07cbb416b77ca"
+    },
+    "cpapp-b.bin": {
+      "size": 19190024,
+      "sha256": "96b41427958c1b412b3e15c5bd9b51e34657ae1e1246344438b8368031ca4859",
+      "architecture": "ARM Thumb",
+      "identity_origin": "Rehashed local original-firmware extraction for the 2026-11-29 publication; not a vendor-published digest."
+    },
+    "dataflowInfraFramework.so": {
+      "size": 310600,
+      "sha256": "9e52f56af846c5ccc6f58ce54e9af70ae12ae5b2dcc2a6aaa2b3836ab0718ca1",
+      "architecture": "AArch64",
+      "identity_origin": "Rehashed local original-firmware extraction for the 2026-11-29 publication; not a vendor-published digest."
+    },
+    "libgpe.so": {
+      "size": 106520,
+      "sha256": "80fc6236379933f80c2689aa002e0cf39483da8d45e876705d2a427cd1a2a7d1",
+      "architecture": "AArch64",
+      "identity_origin": "Rehashed local original-firmware extraction for the 2026-11-29 publication; not a vendor-published digest."
     }
   },
   "provenance": {
